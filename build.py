@@ -387,7 +387,7 @@ THANKS = f"""
   <p class="eyebrow mono">Received</p>
   <h1>Thank you &mdash; it's in</h1>
   <p class="lede">The team reviews every submission personally and replies by email within one business day. Want to skip the back-and-forth? Pick a time for your 30-minute call right now.</p>
-  <div class="ctarow"><a class="btn btn-gold" href="https://calendly.com/justin-datalegacy/30min" rel="noopener">Book Your Call Now</a><a class="btn btn-line" href="how-it-works.html">Read How It Works</a></div>
+  <div class="ctarow"><a class="btn btn-gold" href="https://calendly.com/datalegacy/30min" rel="noopener">Book Your Call Now</a><a class="btn btn-line" href="how-it-works.html">Read How It Works</a></div>
   <p class="mono tiny">Need to add something? Email <a href="mailto:{EMAIL}">{EMAIL}</a></p>
 </div></section>
 <!-- CONVERSION PAGE: fire GA4 / Google Ads / Meta "Lead" events here. js/site.js already calls gtag('event','generate_lead') and fbq('track','Lead') when those tags exist. -->
