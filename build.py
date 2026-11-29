@@ -302,7 +302,7 @@ APPLY = f"""
 <section class="hero slim"><div class="wrap">
   <p class="eyebrow mono">Apply</p>
   <h1>Find out whether your records qualify</h1>
-  <p class="lede">A few questions tell us enough to gauge buyer interest. You won't be asked to share any data, and applying costs nothing.</p>
+  <p class="lede">A few questions tell us enough to gauge buyer interest. You won't be asked to share any data, and applying costs nothing. If your records qualify, the next step is a 30-minute call you can book instantly.</p>
 </div></section>
 <section class="sec"><div class="wrap narrow">
   <form class="form card" action="{FORMSPREE}" method="POST" data-dlform data-goal="apply">
@@ -329,34 +329,19 @@ CALL = f"""
 <section class="hero slim"><div class="wrap">
   <p class="eyebrow mono">Consultation</p>
   <h1>Request a call</h1>
-  <p class="lede">Thirty minutes on your systems, your history and what you'd be open to. You share no data, and there's no obligation.</p>
+  <p class="lede">Thirty minutes on your systems, your history and what you'd be open to. You share no data, and there's no obligation. Pick a time below and it goes straight on the calendar &mdash; no back-and-forth.</p>
   <ol class="ministeps mono">
-    <li><b>1</b> Choose a day and time that suits you.</li>
-    <li><b>2</b> The team confirms with a calendar invite within one business day.</li>
+    <li><b>1</b> Pick a day and time that suits you.</li>
+    <li><b>2</b> A calendar invite with a video link arrives instantly.</li>
     <li><b>3</b> After the call, you decide whether to go further.</li>
   </ol>
   <p class="mono tiny">Prefer email? <a href="mailto:{EMAIL}">{EMAIL}</a></p>
 </div></section>
 <section class="sec"><div class="wrap narrow">
-  <form class="form card" action="{FORMSPREE}" method="POST" data-dlform data-goal="call">
-    <input type="hidden" name="_subject" value="DataLegacy — Call request">
-    <input type="hidden" name="form_name" value="request-a-call">
-    {hidden_utm()}
-    <label>Full name<input type="text" name="name" required autocomplete="name"></label>
-    <label>Email<input type="email" name="email" required autocomplete="email"></label>
-    <label>Phone <span class="opt">(optional)</span><input type="tel" name="phone" autocomplete="tel"></label>
-    <label>Company<input type="text" name="company" required autocomplete="organization"></label>
-    <label>Desk employees{EMP_SEL}</label>
-    <label>Years of digital records{YRS_SEL}</label>
-    <label>Main systems <span class="opt">(optional)</span><input type="text" name="main_systems" placeholder="e.g. QuickBooks, HubSpot, Procore"></label>
-    <fieldset><legend>Preferred time for the 30-minute call</legend>
-      <label>Date (Monday to Friday)<input type="date" name="preferred_date"></label>
-      <label>Time of day<select name="preferred_time"><option value="" selected disabled>Select</option><option>Morning (8–11 am)</option><option>Midday (11 am–2 pm)</option><option>Afternoon (2–5 pm)</option></select></label>
-      <p class="small mono" data-tznote>Times are in your local time zone.</p>
-    </fieldset>
-    <button class="btn btn-solid" type="submit">Request This Time</button>
-    <p class="small">Free and confidential. The team will confirm by email with a calendar invite. Your details are never shared with buyers without your approval. See our <a href="privacy.html">Privacy Policy</a>.</p>
-  </form>
+  <div class="calwrap card" data-calendly="https://calendly.com/datalegacy/30min">
+    <p class="small calfallback">Loading the scheduler&hellip; if it doesn't appear, <a href="https://calendly.com/datalegacy/30min" rel="noopener">book your time directly here</a>.</p>
+  </div>
+  <p class="small">Free and confidential. Your details are never shared with buyers without your approval. See our <a href="privacy.html">Privacy Policy</a>.</p>
 </div></section>
 """
 
@@ -387,7 +372,7 @@ THANKS = f"""
   <p class="eyebrow mono">Received</p>
   <h1>Thank you &mdash; it's in</h1>
   <p class="lede">The team reviews every submission personally and replies by email within one business day. Want to skip the back-and-forth? Pick a time for your 30-minute call right now.</p>
-  <div class="ctarow"><a class="btn btn-gold" href="https://calendly.com/datalegacy/30min" rel="noopener">Book Your Call Now</a><a class="btn btn-line" href="how-it-works.html">Read How It Works</a></div>
+  <div class="ctarow"><a class="btn btn-gold" href="request-a-call.html">Book Your Call Now</a><a class="btn btn-line" href="how-it-works.html">Read How It Works</a></div>
   <p class="mono tiny">Need to add something? Email <a href="mailto:{EMAIL}">{EMAIL}</a></p>
 </div></section>
 <!-- CONVERSION PAGE: fire GA4 / Google Ads / Meta "Lead" events here. js/site.js already calls gtag('event','generate_lead') and fbq('track','Lead') when those tags exist. -->

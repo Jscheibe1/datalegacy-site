@@ -309,3 +309,7 @@ h1,h2{text-wrap:balance}
 
 /* no single-word last lines in body text (supported browsers) */
 p{text-wrap:pretty}
+
+/* Calendly embed */
+.calwrap{padding:10px;overflow:hidden}
+.calfallback{padding:28px 18px;text-align:center}

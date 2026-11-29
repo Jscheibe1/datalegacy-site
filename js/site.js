@@ -130,6 +130,35 @@
     });
   });
 
+  /* ---- Calendly inline embed: UTM passthrough + booking conversion events ---- */
+  var cal = document.querySelector("[data-calendly]");
+  if (cal) {
+    var calUrl = cal.getAttribute("data-calendly") + "?hide_gdpr_banner=1&background_color=FBFBF7&text_color=17241D&primary_color=1C3A2D";
+    try {
+      var cattr = JSON.parse(sessionStorage.getItem("dl_attr") || "{}");
+      ["utm_source","utm_medium","utm_campaign","utm_term","utm_content"].forEach(function (k) {
+        if (cattr[k]) calUrl += "&" + k + "=" + encodeURIComponent(cattr[k]);
+      });
+    } catch (e) {}
+    var cdiv = document.createElement("div");
+    cdiv.className = "calendly-inline-widget";
+    cdiv.setAttribute("data-url", calUrl);
+    cdiv.style.minWidth = "300px";
+    cdiv.style.height = "780px";
+    cal.innerHTML = "";
+    cal.appendChild(cdiv);
+    var cs = document.createElement("script");
+    cs.src = "https://assets.calendly.com/assets/external/widget.js";
+    cs.async = true;
+    document.body.appendChild(cs);
+    window.addEventListener("message", function (e) {
+      if (/calendly\.com$/.test(e.origin) && e.data && e.data.event === "calendly.event_scheduled") {
+        try { if (typeof gtag === "function") gtag("event", "generate_lead", { form: "call_booked" }); } catch (err) {}
+        try { if (typeof fbq === "function") fbq("track", "Schedule"); } catch (err) {}
+      }
+    });
+  }
+
   /* ---- thank-you page conversion events ---- */
   if (/thank-you/.test(location.pathname)) {
     try { if (typeof gtag === "function") gtag("event", "conversion_thank_you"); } catch (e) {}
