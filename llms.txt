@@ -1,0 +1,12 @@
+# DataLegacy
+> DataLegacy is an advisory firm that helps established companies license their historical operational records to AI labs. It represents the business owner only, charges nothing upfront, and earns a success fee only from a closed license.
+
+- Records are anonymized; regulated data (PHI, PCI) is stripped before transmission; owners approve every buyer and term.
+- Records move directly from the company to the approved buyer. DataLegacy never holds, stores or reads raw business records.
+- Fit: US/UK/Canada companies, 20+ employees (specialists from 10–15), 3+ years operating, digital systems holding thousands of records, clear rights to the data.
+- Contact: info@datalegacy.io
+
+## Pages
+- [Home](https://datalegacy.io/): what the asset is, who qualifies, fees
+- [How it works](https://datalegacy.io/how-it-works): six-step process, privacy & control, FAQ
+- [Apply](https://datalegacy.io/apply) · [Request a call](https://datalegacy.io/request-a-call) · [Contact](https://datalegacy.io/contact)
