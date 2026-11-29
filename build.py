@@ -161,7 +161,7 @@ f'''<p class="lead">Records are worth most when they span several years, involve
   <div class="ybars"><span class="ybar lite" style="--h:10px"></span><span class="ybar lite" style="--h:16px"></span><span class="ybar" style="--h:26px"></span><span class="ybar" style="--h:36px"></span><span class="ybar" style="--h:46px"></span><span class="ybar" style="--h:56px"></span><span class="ybar" style="--h:66px"></span><span class="ybar" style="--h:76px"></span><span class="ybar" style="--h:86px"></span><span class="ybar" style="--h:96px"></span><span class="ybar" style="--h:106px"></span><span class="ybar" style="--h:116px"></span><span class="ybar" style="--h:124px"></span><span class="ybar" style="--h:132px"></span><span class="ybar" style="--h:140px"></span><span class="ybar" style="--h:148px"></span><span class="ybar" style="--h:156px"></span><span class="ybar" style="--h:164px"></span></div>
   <div class="ylabels mono"><span>3+ years</span><span>8 to 15 years: ideal</span><span>15+</span></div>
 </div>
-<p class="mono tiny">Illustrative timeline. Key value drivers: 3+ to 15+ years of digital history, many contributors, connected systems, documented outcomes.</p>''')}
+<p class="mono tiny">Illustrative. The longer the history, the more people involved, and the more connected and documented the records, the more a license tends to be worth.</p>''')}
 
 {sec("Qualification","Who qualifies",
 f'''<div class="quals">{qual_html}</div>
@@ -231,7 +231,7 @@ HOW = f"""
 <section class="hero slim"><div class="wrap">
   <p class="eyebrow mono">Process</p>
   <h1>How a license comes together</h1>
-  <p class="lede">Six steps from first call to payout. You make every decision; we do the work in between. Illustrative timeline &mdash; most transactions target a close 4 to 6 weeks after the manifest is set.</p>
+  <p class="lede">There are six steps between your first call and your payout. You make every decision along the way, and we handle the work in between. Timelines vary from deal to deal, but once the manifest is set, most aim to close within 4 to 6 weeks.</p>
 </div></section>
 
 <section class="sec"><div class="wrap">
@@ -521,7 +521,7 @@ MARKET = """
 <section class="sec"><div class="wrap">
   <p class="eyebrow mono">The market</p>
   <h2>This is already happening</h2>
-  <p class="lead">Verifiable, public and recent &mdash; read the sources yourself.</p>
+  <p class="lead">Every item below is public and recent, and you can read the sources yourself.</p>
   <div class="mkt">
     <a class="mcard" href="https://www.morningstar.com/news/business-wire/20261008780808/micro1-announces-1-billion-enterprise-ai-data-commitment" target="_blank" rel="noopener"><span class="mono msrc">BUSINESS WIRE &middot; OCT 9, 2026</span><span class="serif mhead">micro1 announces $1 billion enterprise AI data commitment.</span><span class="mono mlink">Read the release &rarr;</span></a>
     <a class="mcard" href="https://www.businessinsider.com/micro1-invests-license-data-ai-model-development-2026-10" target="_blank" rel="noopener"><span class="mono msrc">BUSINESS INSIDER &middot; OCT 2026</span><span class="serif mhead">A $1 billion bet on licensing companies' data for AI development.</span><span class="mono mlink">Read the coverage &rarr;</span></a>
@@ -534,7 +534,7 @@ FAQPAGE = """
 <section class="hero slim"><div class="wrap">
   <p class="eyebrow mono">Questions</p>
   <h1>Questions owners ask</h1>
-  <p class="lede">Plain answers to everything owners raise before a first call. Anything else, ask on the call &mdash; there's no obligation.</p>
+  <p class="lede">These are the questions owners ask most before a first call, answered plainly. If yours isn't here, bring it to the call &mdash; there's no obligation.</p>
 </div></section>
 <section class="sec"><div class="wrap">
   {faq_html}
