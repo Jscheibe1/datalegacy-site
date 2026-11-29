@@ -192,15 +192,11 @@ f'''<div class="quals">{qual_html}</div>
 
 <section class="sec" id="about"><div class="wrap">
   <p class="eyebrow mono">About</p>
-  <h2>Who you'll work with</h2>
+  <h2>How we work with you</h2>
   <blockquote class="pull serif">&ldquo;The business owner keeps ownership, approval and control of their data at every step.&rdquo;</blockquote>
-  <p>DataLegacy was founded by Justin Lubert and Joshua Scheibe &mdash; a combined 15+ years of high-value sales, advisory and business development work across AI infrastructure, private equity, private aviation and strategic partnerships.</p>
-  <p>They built the firm around the single rule quoted above: the owner stays in control at every step, or the deal doesn't happen.</p>
-  <p>Your first call is with one of the founders, and the founders stay directly involved from first conversation to final payout &mdash; you are never handed off to a junior team.</p>
-  <div class="founders">
-    <div class="fcard"><span class="serif fname">Justin Lubert</span><span class="mono eyebrow">Co-founder</span><p>A decade of high-value sales and advisory work across AI infrastructure, private aviation and private equity, guiding founders and owners through complex, high-stakes transactions.</p></div>
-    <div class="fcard"><span class="serif fname">Joshua Scheibe</span><span class="mono eyebrow">Co-founder</span><p>Founder of a Los Angeles advisory practice, with years of capital, private equity and business development work across consumer, entertainment and technology.</p></div>
-  </div>
+  <p>DataLegacy is a specialist brokerage with a single focus: representing established companies when AI labs want to license their historical operational records. We sit on your side of the table only &mdash; we represent the owner, never the buyer, and we are paid only when you are.</p>
+  <p>The firm is built around the rule quoted above: the owner stays in control at every step, or the deal doesn't happen.</p>
+  <p>You work with the same senior team from first conversation to final payout &mdash; the people on your first call are the people who negotiate your license. You are never handed off.</p>
   <div class="ctarow"><a class="btn btn-solid" href="request-a-call.html">Request a Call</a><a class="btn btn-line" href="how-it-works.html">How It Works</a></div>
 </div></section>
 """
@@ -324,7 +320,7 @@ APPLY = f"""
     <label>Who referred you? <span class="opt">(optional)</span><input type="text" name="referred_by" placeholder="A colleague, advisor or partner"></label>
     <label>Anything we should know? <span class="opt">(optional)</span><textarea name="notes" rows="4"></textarea></label>
     <button class="btn btn-solid" type="submit">Submit Application</button>
-    <p class="small">Free and confidential. The founders review every application personally and reply by email within one business day. Your details are never shared with buyers without your approval. See our <a href="privacy.html">Privacy Policy</a>.</p>
+    <p class="small">Free and confidential. The team reviews every application personally and replies by email within one business day. Your details are never shared with buyers without your approval. See our <a href="privacy.html">Privacy Policy</a>.</p>
   </form>
 </div></section>
 """
@@ -336,7 +332,7 @@ CALL = f"""
   <p class="lede">Thirty minutes on your systems, your history and what you'd be open to. You share no data, and there's no obligation.</p>
   <ol class="ministeps mono">
     <li><b>1</b> Choose a day and time that suits you.</li>
-    <li><b>2</b> A founder confirms with a calendar invite within one business day.</li>
+    <li><b>2</b> The team confirms with a calendar invite within one business day.</li>
     <li><b>3</b> After the call, you decide whether to go further.</li>
   </ol>
   <p class="mono tiny">Prefer email? <a href="mailto:{EMAIL}">{EMAIL}</a></p>
@@ -359,7 +355,7 @@ CALL = f"""
       <p class="small mono" data-tznote>Times are in your local time zone.</p>
     </fieldset>
     <button class="btn btn-solid" type="submit">Request This Time</button>
-    <p class="small">Free and confidential. A founder will confirm by email with a calendar invite. Your details are never shared with buyers without your approval. See our <a href="privacy.html">Privacy Policy</a>.</p>
+    <p class="small">Free and confidential. The team will confirm by email with a calendar invite. Your details are never shared with buyers without your approval. See our <a href="privacy.html">Privacy Policy</a>.</p>
   </form>
 </div></section>
 """
@@ -368,7 +364,7 @@ CONTACT = f"""
 <section class="hero slim"><div class="wrap">
   <p class="eyebrow mono">Contact</p>
   <h1>Get in touch</h1>
-  <p class="lede">Questions about the process, a specific system, or whether your records qualify &mdash; send a note and the founders reply within one business day.</p>
+  <p class="lede">Questions about the process, a specific system, or whether your records qualify &mdash; send a note and the team replies within one business day.</p>
   <p class="mono tiny">Email: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
 </div></section>
 <section class="sec"><div class="wrap narrow">
@@ -390,7 +386,7 @@ THANKS = f"""
 <section class="hero slim"><div class="wrap">
   <p class="eyebrow mono">Received</p>
   <h1>Thank you &mdash; it's in</h1>
-  <p class="lede">The founders review every submission personally and reply by email within one business day, usually with a calendar invite for a 30-minute call.</p>
+  <p class="lede">The team reviews every submission personally and replies by email within one business day, usually with a calendar invite for a 30-minute call.</p>
   <div class="ctarow"><a class="btn btn-line" href="how-it-works.html">Read How It Works</a><a class="btn btn-line" href="index.html">Back to Home</a></div>
   <p class="mono tiny">Need to add something? Email <a href="mailto:{EMAIL}">{EMAIL}</a></p>
 </div></section>
@@ -398,7 +394,7 @@ THANKS = f"""
 """
 
 # ---------------------------------------------------------------- SCHEMA
-ORG = f'{{"@type":"Organization","@id":"{DOMAIN}#org","name":"DataLegacy","url":"{DOMAIN}/","email":"{EMAIL}","description":"Advisory firm helping established companies license their historical operational records to AI labs.","founder":[{{"@type":"Person","name":"Justin Lubert"}},{{"@type":"Person","name":"Joshua Scheibe"}}],"logo":"{DOMAIN}/logo.svg"}}'
+ORG = f'{{"@type":"Organization","@id":"{DOMAIN}#org","name":"DataLegacy","url":"{DOMAIN}/","email":"{EMAIL}","description":"Advisory firm helping established companies license their historical operational records to AI labs.","logo":"{DOMAIN}/logo.svg"}}'
 SITE = f'{{"@type":"WebSite","@id":"{DOMAIN}#site","url":"{DOMAIN}/","name":"DataLegacy","publisher":{{"@id":"{DOMAIN}#org"}}}}'
 SERVICE = f'{{"@type":"Service","name":"Business data licensing advisory","provider":{{"@id":"{DOMAIN}#org"}},"serviceType":"Data licensing advisory","areaServed":["US","GB","CA"],"audience":{{"@type":"Audience","audienceType":"Owners of established businesses with 3+ years of digital operational records"}}}}'
 def schema(*parts):
@@ -416,10 +412,10 @@ PAGES["apply"] = dict(title="Apply — DataLegacy",
  desc="Find out whether your company's records qualify for AI licensing. A few questions, no data shared, free and confidential.",
  main=APPLY, schema=schema(ORG,SITE), robots="")
 PAGES["request-a-call"] = dict(title="Request a call — DataLegacy",
- desc="Request a free, confidential 30-minute call with a DataLegacy founder. You share no data and there is no obligation.",
+ desc="Request a free, confidential 30-minute call with the DataLegacy team. You share no data and there is no obligation.",
  main=CALL, schema=schema(ORG,SITE), robots="")
 PAGES["contact"] = dict(title="Contact — DataLegacy",
- desc="Contact DataLegacy. Questions about licensing your business records to AI labs, answered by the founders within one business day.",
+ desc="Contact DataLegacy. Questions about licensing your business records to AI labs, answered directly by the team within one business day.",
  main=CONTACT, schema=schema(ORG,SITE), robots="")
 PAGES["thank-you"] = dict(title="Thank you — DataLegacy",
  desc="Your request has been received.", main=THANKS, schema=schema(ORG,SITE),
