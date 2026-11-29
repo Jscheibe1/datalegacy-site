@@ -5,7 +5,7 @@ import os, html
 OUT = "/home/claude/datalegacy-site"
 DOMAIN = "https://datalegacy.io"   # [CONFIRM] production domain
 EMAIL = "info@datalegacy.io"
-FORMSPREE = "https://formspree.io/f/YOUR_FORM_ID"  # TODO: replace with real Formspree ID(s)
+FORMSPREE = "https://formspree.io/f/mjywdjaa"  # Formspree: "datalegacy leads"
 
 MARK = '<svg class="mark" viewBox="0 0 64 64" width="34" height="34" role="img" aria-label="DataLegacy"><rect width="64" height="64" fill="#1C3A2D"/><rect x="16" y="13" width="32" height="5" fill="#F3F4ED"/><rect x="16" y="24" width="22" height="5" fill="#F3F4ED"/><rect x="16" y="35" width="28" height="5" fill="#A9894B"/><rect x="16" y="46" width="14" height="5" fill="#F3F4ED"/></svg>'
 MARK_REV = '<svg class="mark" viewBox="0 0 64 64" width="34" height="34" role="img" aria-label="DataLegacy"><rect width="64" height="64" fill="#F3F4ED"/><rect x="16" y="13" width="32" height="5" fill="#12261D"/><rect x="16" y="24" width="22" height="5" fill="#12261D"/><rect x="16" y="35" width="28" height="5" fill="#A9894B"/><rect x="16" y="46" width="14" height="5" fill="#12261D"/></svg>'

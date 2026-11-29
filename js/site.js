@@ -101,32 +101,32 @@
   var tz = document.querySelector("[data-tznote]");
   if (tz) { try { tz.textContent = "Times are in your local time zone (" + Intl.DateTimeFormat().resolvedOptions().timeZone + ")."; } catch (e) {} }
 
-  /* ---- forms: Formspree guard + redirect + conversion hooks ---- */
+  /* ---- forms: AJAX submit to Formspree, then thank-you redirect + conversion hooks ---- */
   document.querySelectorAll("form[data-dlform]").forEach(function (form) {
-    var next = form.querySelector('input[name="_next"]');
-    if (!next) {
-      next = document.createElement("input");
-      next.type = "hidden"; next.name = "_next";
-      next.value = location.origin + location.pathname.replace(/[^\/]*$/, "") + "thank-you.html";
-      form.appendChild(next);
-    }
     form.addEventListener("submit", function (ev) {
-      if (form.action.indexOf("YOUR_FORM_ID") !== -1) {
-        ev.preventDefault();
-        var note = form.querySelector(".formnote");
-        if (!note) {
-          note = document.createElement("p");
-          note.className = "formnote";
-          note.textContent = "Preview build: this form is not connected yet. Replace YOUR_FORM_ID with the real Formspree endpoint to go live.";
-          form.insertBefore(note, form.firstChild);
-          note.scrollIntoView({ block: "center" });
-        }
-        return;
-      }
-      /* conversion hooks — fire when the ad tags are installed */
-      var goal = form.getAttribute("data-goal") || "lead";
-      try { if (typeof gtag === "function") gtag("event", "generate_lead", { form: goal }); } catch (e) {}
-      try { if (typeof fbq === "function") fbq("track", "Lead", { content_name: goal }); } catch (e) {}
+      ev.preventDefault();
+      var btn = form.querySelector('button[type="submit"], .btn');
+      var note = form.querySelector(".formnote");
+      if (note) note.remove();
+      if (btn) { btn.disabled = true; btn.dataset.label = btn.textContent; btn.textContent = "Sending\u2026"; }
+      fetch(form.action, {
+        method: "POST",
+        body: new FormData(form),
+        headers: { "Accept": "application/json" }
+      }).then(function (res) {
+        if (!res.ok) throw new Error("formspree " + res.status);
+        var goal = form.getAttribute("data-goal") || "lead";
+        try { if (typeof gtag === "function") gtag("event", "generate_lead", { form: goal }); } catch (e) {}
+        try { if (typeof fbq === "function") fbq("track", "Lead", { content_name: goal }); } catch (e) {}
+        location.href = "thank-you.html";
+      }).catch(function () {
+        if (btn) { btn.disabled = false; btn.textContent = btn.dataset.label || "Submit"; }
+        var n = document.createElement("p");
+        n.className = "formnote";
+        n.textContent = "Something went wrong sending the form. Please try again, or email us directly at info@datalegacy.io.";
+        form.insertBefore(n, form.firstChild);
+        n.scrollIntoView({ block: "center" });
+      });
     });
   });
 
